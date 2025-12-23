@@ -44,7 +44,7 @@
     "hbs": "^4.2.0",
     "html-to-text": "^9.0.5",
     "jsdom": "^26.1.0",
-    "langchain": "^0.3.21",
+    "langchain": "^0.3.37",
     "pdf-parse": "^1.1.1",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1",
